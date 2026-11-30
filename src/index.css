@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #F7F1E5;
+  --bg-card: #FCF9F2;
+  --text-main: #1F2A24;
+  --primary: #2F5D46;
+  --terracotta: #C65D3B;
+  --corn: #E3A72F;
+  --river: #3E7C8C;
+  --border-beige: #D9CDB4;
+}
+
+html {
+  font-size: 17px;
+  scroll-behavior: smooth;
+}
+
+html.large-text {
+  font-size: 20px;
+}
+
+body {
+  font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-paper);
+  color: var(--text-main);
+  line-height: 1.55;
+  margin: 0;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Fraunces', Georgia, serif;
+  text-wrap: balance;
+}
+
+code, pre, .font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Foco accesible en amarillo maíz de 3 px */
+*:focus-visible {
+  outline: 3px solid #E3A72F !important;
+  outline-offset: 2px !important;
+}
+
+/* Respetar prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hoja de impresión limpia para el conductor */
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 12pt !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-card {
+    border: 1px solid #333 !important;
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+  }
+}

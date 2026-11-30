@@ -1,0 +1,6 @@
+{
+  "name": "RutaComún",
+  "description": "Optimizador de transporte comunitario y visualizador de algoritmos de complejidad para Penonomé, Coclé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
